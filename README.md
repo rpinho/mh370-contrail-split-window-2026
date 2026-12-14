@@ -4,12 +4,14 @@
 
 ## Corrections (v1.1, 2026-12-14)
 
-An independent citation audit found one wrong attribution in the prior-art list. I checked both pages and fixed it:
+An independent citation audit found two errors in the prior-art list. I checked the pages and fixed them:
 
 - The figure of 1,372 candidate paths in Godfrey, Iannello and Ulich (2019) was attributed to AirlineRatings (2 July 2019).
   AirlineRatings says "hundreds of flight paths". The 1,372 comes from Iannello's post "A Comprehensive Survey of Possible
   MH370 Paths" (30 June 2019), which is now cited for it. RESPONSE_R2.md keeps the old wording as part of the review
   record.
+- The 2020 work by Iannello, Ulich, Godfrey and Banks was cited by its PDF's file name. It now carries the blog post's
+  title, "Search Recommendation for MH370's Debris Field" (1 February 2020), with the PDF name in parentheses.
 
 No code, data or result changed.
 
@@ -143,7 +145,9 @@ All figures are in out_v2/, out_v2_r1/ and out_v2_r2/ (JSON).
 - **Godfrey, Iannello and Ulich (2019).** "Blowin' in the Wind", a flight-path study of 1,372 candidate paths, as
   described in Iannello, "A Comprehensive Survey of Possible MH370 Paths", 30 June 2019
   (https://mh370.radiantphysics.com/2019/06/30/a-comprehensive-survey-of-possible-mh370-paths/). AirlineRatings
-  reported the study on 2 July 2019 as examining "hundreds of flight paths". Also Iannello, Ulich, Godfrey and Banks, "MH370 Search Area Recommendation" (2020). In what I
+  reported the study on 2 July 2019 as examining "hundreds of flight paths". Also Iannello, "Search Recommendation for MH370's Debris Field", 1 February 2020
+  (https://mh370.radiantphysics.com/2020/02/01/search-recommendation-for-mh370s-debris-field/), with the attached
+  report by Iannello, Ulich, Godfrey and Banks ("2020-02-01 MH370 Search Area Recommendation"). In what I
   read, neither uses contrail imagery; they are cited as path work.
 - **Kristensen,** "How to find MH370?" (arXiv:1811.09315). Cites "several contrails" as supporting evidence.
 - We found no earlier pre-registered split-window search for this turn in a standard web search. This is not a
