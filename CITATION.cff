@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "MH370 final turn: a pre-registered split-window contrail search (MODIS and VIIRS, 2014-03-07)"
 type: software
-version: 1.0.0
+version: 1.1.0
 date-released: 2026-12-14
 license: CC-BY-4.0
 authors:

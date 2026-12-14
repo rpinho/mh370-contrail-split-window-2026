@@ -2,6 +2,17 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25197869.svg)](https://doi.org/10.5281/zenodo.25197869)
 
+## Corrections (v1.1, 2026-12-14)
+
+An independent citation audit found one wrong attribution in the prior-art list. I checked both pages and fixed it:
+
+- The figure of 1,372 candidate paths in Godfrey, Iannello and Ulich (2019) was attributed to AirlineRatings (2 July 2019).
+  AirlineRatings says "hundreds of flight paths". The 1,372 comes from Iannello's post "A Comprehensive Survey of Possible
+  MH370 Paths" (30 June 2019), which is now cited for it. RESPONSE_R2.md keeps the old wording as part of the review
+  record.
+
+No code, data or result changed.
+
 > **Erratum.** The C3 air-route p-values (4e-39, 2e-73) and the phrase "both gates passed" in RESULT_v2.md and
 > FREEZE_v2.1.md are withdrawn; see [ERRATUM_RESULT_v2.md](ERRATUM_RESULT_v2.md). Those two files are kept
 > byte-identical as part of the pre-registration record.
@@ -129,8 +140,10 @@ All figures are in out_v2/, out_v2_r1/ and out_v2_r2/ (JSON).
     2015.
   - Post hoc, that location is clear sky in MODIS at 19:05 with no line of any bearing, and planted 2-3 K lines
     there were detected 9 of 9 times. This is a different band and time, not a test of his feature.
-- **Godfrey, Iannello and Ulich (2019).** A flight-path study of 1,372 candidate paths (reported by AirlineRatings,
-  2 July 2019). Also Iannello, Ulich, Godfrey and Banks, "MH370 Search Area Recommendation" (2020). In what I
+- **Godfrey, Iannello and Ulich (2019).** "Blowin' in the Wind", a flight-path study of 1,372 candidate paths, as
+  described in Iannello, "A Comprehensive Survey of Possible MH370 Paths", 30 June 2019
+  (https://mh370.radiantphysics.com/2019/06/30/a-comprehensive-survey-of-possible-mh370-paths/). AirlineRatings
+  reported the study on 2 July 2019 as examining "hundreds of flight paths". Also Iannello, Ulich, Godfrey and Banks, "MH370 Search Area Recommendation" (2020). In what I
   read, neither uses contrail imagery; they are cited as path work.
 - **Kristensen,** "How to find MH370?" (arXiv:1811.09315). Cites "several contrails" as supporting evidence.
 - We found no earlier pre-registered split-window search for this turn in a standard web search. This is not a
