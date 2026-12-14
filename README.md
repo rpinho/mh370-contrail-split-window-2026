@@ -1,5 +1,7 @@
 # MH370 final turn: a pre-registered split-window contrail search (MODIS and VIIRS, 2014-03-07)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25197869.svg)](https://doi.org/10.5281/zenodo.25197869)
+
 > **Erratum.** The C3 air-route p-values (4e-39, 2e-73) and the phrase "both gates passed" in RESULT_v2.md and
 > FREEZE_v2.1.md are withdrawn; see [ERRATUM_RESULT_v2.md](ERRATUM_RESULT_v2.md). Those two files are kept
 > byte-identical as part of the pre-registration record.

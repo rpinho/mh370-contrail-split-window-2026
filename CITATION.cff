@@ -23,3 +23,4 @@ abstract: >-
   controls. The pre-registered statistic cannot see a single contrail and 1 K contrails are invisible (2%
   recall). MODIS: no excess of route-compatible segments (rank 10 of 18); VIIRS underpowered; the air-route
   control failed in substance. Not peer-reviewed; blind AI referee, two rounds.
+doi: 10.5281/zenodo.25197869
