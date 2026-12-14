@@ -1,0 +1,8 @@
+viirs 3.0 0.0 30.0 r3=0.86 C3 enrich 1.14 p 2.4e-22 medS 55.08
+viirs 3.0 0.0 40.0 r3=0.83 C3 enrich 1.03 p 0.049 medS 33.85
+viirs 3.0 0.0 60.0 r3=0.77 C3 enrich 0.75 p 1 medS 10.29
+viirs 3.0 1.0 30.0 r3=0.74 C3 enrich 1.15 p 1.3e-22 medS 36.98
+viirs 3.0 1.0 40.0 r3=0.69 C3 enrich 1.00 p 0.42 medS 17.36
+viirs 3.0 1.0 60.0 r3=0.62 C3 enrich 0.77 p 1 medS 8.49
+viirs 3.0 2.0 30.0 r3=0.45 C3 enrich 1.08 p 7.2e-06 medS 20.43
+GRID DONE

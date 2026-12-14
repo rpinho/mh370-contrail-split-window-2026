@@ -1,0 +1,1362 @@
+[
+ {
+  "group": "targets",
+  "day": "2014-03-07",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014066.1905.061.2018052084154.hdf",
+  "size": 64266651,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/066/MYD021KM.A2014066.1905.061.2018052084154.hdf"
+ },
+ {
+  "group": "targets",
+  "day": "2014-03-07",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014066.1910.061.2018052084159.hdf",
+  "size": 69647898,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/066/MYD021KM.A2014066.1910.061.2018052084159.hdf"
+ },
+ {
+  "group": "targets",
+  "day": "2014-03-07",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014066.1915.061.2018052084200.hdf",
+  "size": 67745673,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/066/MYD021KM.A2014066.1915.061.2018052084200.hdf"
+ },
+ {
+  "group": "targets",
+  "day": "2014-03-07",
+  "product": "MYD03",
+  "name": "MYD03.A2014066.1905.061.2018051175154.hdf",
+  "size": 33881650,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/066/MYD03.A2014066.1905.061.2018051175154.hdf"
+ },
+ {
+  "group": "targets",
+  "day": "2014-03-07",
+  "product": "MYD03",
+  "name": "MYD03.A2014066.1910.061.2018051175747.hdf",
+  "size": 27344322,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/066/MYD03.A2014066.1910.061.2018051175747.hdf"
+ },
+ {
+  "group": "targets",
+  "day": "2014-03-07",
+  "product": "MYD03",
+  "name": "MYD03.A2014066.1915.061.2018051175559.hdf",
+  "size": 26806972,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/066/MYD03.A2014066.1915.061.2018051175559.hdf"
+ },
+ {
+  "group": "targets",
+  "day": "2014-03-07",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014066.1848.002.2021021045338.nc",
+  "size": 65350939,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/066/VNP02MOD.A2014066.1848.002.2021021045338.nc"
+ },
+ {
+  "group": "targets",
+  "day": "2014-03-07",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014066.1854.002.2021021045509.nc",
+  "size": 67155629,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/066/VNP02MOD.A2014066.1854.002.2021021045509.nc"
+ },
+ {
+  "group": "targets",
+  "day": "2014-03-07",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014066.1900.002.2021021045359.nc",
+  "size": 69588567,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/066/VNP02MOD.A2014066.1900.002.2021021045359.nc"
+ },
+ {
+  "group": "targets",
+  "day": "2014-03-07",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014066.1848.002.2021021011104.nc",
+  "size": 56080550,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/066/VNP03MOD.A2014066.1848.002.2021021011104.nc"
+ },
+ {
+  "group": "targets",
+  "day": "2014-03-07",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014066.1854.002.2021021011458.nc",
+  "size": 46248798,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/066/VNP03MOD.A2014066.1854.002.2021021011458.nc"
+ },
+ {
+  "group": "targets",
+  "day": "2014-03-07",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014066.1900.002.2021021011405.nc",
+  "size": 42402369,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/066/VNP03MOD.A2014066.1900.002.2021021011405.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-25",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014056.1835.061.2018052074556.hdf",
+  "size": 70486037,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/056/MYD021KM.A2014056.1835.061.2018052074556.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-25",
+  "product": "MYD03",
+  "name": "MYD03.A2014056.1835.061.2018051174228.hdf",
+  "size": 27563875,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/056/MYD03.A2014056.1835.061.2018051174228.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-25",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014056.1842.002.2021021005253.nc",
+  "size": 66576857,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/056/VNP02MOD.A2014056.1842.002.2021021005253.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-25",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014056.1848.002.2021021004439.nc",
+  "size": 65572429,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/056/VNP02MOD.A2014056.1848.002.2021021004439.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-25",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014056.1842.002.2021020182845.nc",
+  "size": 47198854,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/056/VNP03MOD.A2014056.1842.002.2021020182845.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-25",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014056.1848.002.2021020183247.nc",
+  "size": 42006818,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/056/VNP03MOD.A2014056.1848.002.2021020183247.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-26",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014057.1910.061.2018052002941.hdf",
+  "size": 65825764,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/057/MYD021KM.A2014057.1910.061.2018052002941.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-26",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014057.1915.061.2018052002951.hdf",
+  "size": 66931725,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/057/MYD021KM.A2014057.1915.061.2018052002951.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-26",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014057.1920.061.2018052002957.hdf",
+  "size": 67538138,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/057/MYD021KM.A2014057.1920.061.2018052002957.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-26",
+  "product": "MYD03",
+  "name": "MYD03.A2014057.1910.061.2018051162507.hdf",
+  "size": 39260524,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/057/MYD03.A2014057.1910.061.2018051162507.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-26",
+  "product": "MYD03",
+  "name": "MYD03.A2014057.1915.061.2018051162632.hdf",
+  "size": 27696736,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/057/MYD03.A2014057.1915.061.2018051162632.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-26",
+  "product": "MYD03",
+  "name": "MYD03.A2014057.1920.061.2018051162749.hdf",
+  "size": 26525113,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/057/MYD03.A2014057.1920.061.2018051162749.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-26",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014057.1830.002.2021021005240.nc",
+  "size": 64569627,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/057/VNP02MOD.A2014057.1830.002.2021021005240.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-26",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014057.1830.002.2021020184145.nc",
+  "size": 41967444,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/057/VNP03MOD.A2014057.1830.002.2021020184145.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-27",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014058.1955.061.2018052004838.hdf",
+  "size": 64705468,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/058/MYD021KM.A2014058.1955.061.2018052004838.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-27",
+  "product": "MYD03",
+  "name": "MYD03.A2014058.1955.061.2018051163345.hdf",
+  "size": 29243169,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/058/MYD03.A2014058.1955.061.2018051163345.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-27",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014058.1942.002.2021021013120.nc",
+  "size": 65381016,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/058/VNP02MOD.A2014058.1942.002.2021021013120.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-27",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014058.1942.002.2021020190744.nc",
+  "size": 47793300,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/058/VNP03MOD.A2014058.1942.002.2021020190744.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-28",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014059.1900.061.2018052010125.hdf",
+  "size": 64386627,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/059/MYD021KM.A2014059.1900.061.2018052010125.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-28",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014059.1905.061.2018052005611.hdf",
+  "size": 72576213,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/059/MYD021KM.A2014059.1905.061.2018052005611.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-28",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014059.1910.061.2018052010126.hdf",
+  "size": 67701185,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/059/MYD021KM.A2014059.1910.061.2018052010126.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-28",
+  "product": "MYD03",
+  "name": "MYD03.A2014059.1900.061.2018051163514.hdf",
+  "size": 31576740,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/059/MYD03.A2014059.1900.061.2018051163514.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-28",
+  "product": "MYD03",
+  "name": "MYD03.A2014059.1905.061.2018051163550.hdf",
+  "size": 27300303,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/059/MYD03.A2014059.1905.061.2018051163550.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-28",
+  "product": "MYD03",
+  "name": "MYD03.A2014059.1910.061.2018051163517.hdf",
+  "size": 26888572,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/059/MYD03.A2014059.1910.061.2018051163517.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-28",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014059.1918.002.2021021022526.nc",
+  "size": 66420715,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/059/VNP02MOD.A2014059.1918.002.2021021022526.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-28",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014059.1924.002.2021021023415.nc",
+  "size": 65668754,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/059/VNP02MOD.A2014059.1924.002.2021021023415.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-28",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014059.1930.002.2021021020633.nc",
+  "size": 69949479,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/059/VNP02MOD.A2014059.1930.002.2021021020633.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-28",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014059.1918.002.2021020200643.nc",
+  "size": 60838583,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/059/VNP03MOD.A2014059.1918.002.2021020200643.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-28",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014059.1924.002.2021020200519.nc",
+  "size": 46785112,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/059/VNP03MOD.A2014059.1924.002.2021020200519.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-02-28",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014059.1930.002.2021020200201.nc",
+  "size": 42399268,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/059/VNP03MOD.A2014059.1930.002.2021020200201.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-01",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014060.1940.061.2018052033323.hdf",
+  "size": 68221729,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/060/MYD021KM.A2014060.1940.061.2018052033323.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-01",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014060.1945.061.2018052033315.hdf",
+  "size": 71716073,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/060/MYD021KM.A2014060.1945.061.2018052033315.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-01",
+  "product": "MYD03",
+  "name": "MYD03.A2014060.1940.061.2018051164247.hdf",
+  "size": 39063785,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/060/MYD03.A2014060.1940.061.2018051164247.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-01",
+  "product": "MYD03",
+  "name": "MYD03.A2014060.1945.061.2018051164033.hdf",
+  "size": 26249337,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/060/MYD03.A2014060.1945.061.2018051164033.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-01",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014060.1900.002.2021021030438.nc",
+  "size": 65075501,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/060/VNP02MOD.A2014060.1900.002.2021021030438.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-01",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014060.1906.002.2021021024951.nc",
+  "size": 67567986,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/060/VNP02MOD.A2014060.1906.002.2021021024951.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-01",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014060.1912.002.2021021024758.nc",
+  "size": 72167718,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/060/VNP02MOD.A2014060.1912.002.2021021024758.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-01",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014060.1900.002.2021020204301.nc",
+  "size": 57996961,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/060/VNP03MOD.A2014060.1900.002.2021020204301.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-01",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014060.1906.002.2021020204147.nc",
+  "size": 46087616,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/060/VNP03MOD.A2014060.1906.002.2021020204147.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-01",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014060.1912.002.2021020203309.nc",
+  "size": 42399590,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/060/VNP03MOD.A2014060.1912.002.2021020203309.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-02",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014061.1850.061.2018052055414.hdf",
+  "size": 73528172,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/061/MYD021KM.A2014061.1850.061.2018052055414.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-02",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014061.1855.061.2018052055440.hdf",
+  "size": 71715918,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/061/MYD021KM.A2014061.1855.061.2018052055440.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-02",
+  "product": "MYD03",
+  "name": "MYD03.A2014061.1850.061.2018051164518.hdf",
+  "size": 28712336,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/061/MYD03.A2014061.1850.061.2018051164518.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-02",
+  "product": "MYD03",
+  "name": "MYD03.A2014061.1855.061.2018051164510.hdf",
+  "size": 26534028,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/061/MYD03.A2014061.1855.061.2018051164510.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-02",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014061.1842.002.2021021031013.nc",
+  "size": 65006717,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/061/VNP02MOD.A2014061.1842.002.2021021031013.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-02",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014061.1848.002.2021021030512.nc",
+  "size": 70763578,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/061/VNP02MOD.A2014061.1848.002.2021021030512.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-02",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014061.1854.002.2021021030732.nc",
+  "size": 70160036,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/061/VNP02MOD.A2014061.1854.002.2021021030732.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-02",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014061.1842.002.2021020210214.nc",
+  "size": 54814764,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/061/VNP03MOD.A2014061.1842.002.2021020210214.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-02",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014061.1848.002.2021020210758.nc",
+  "size": 46780900,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/061/VNP03MOD.A2014061.1848.002.2021020210758.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-02",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014061.1854.002.2021020210534.nc",
+  "size": 42129293,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/061/VNP03MOD.A2014061.1854.002.2021020210534.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-03",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014062.1930.061.2018052060856.hdf",
+  "size": 67153696,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/062/MYD021KM.A2014062.1930.061.2018052060856.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-03",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014062.1935.061.2018052060914.hdf",
+  "size": 74752754,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/062/MYD021KM.A2014062.1935.061.2018052060914.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-03",
+  "product": "MYD03",
+  "name": "MYD03.A2014062.1930.061.2018051170601.hdf",
+  "size": 30995796,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/062/MYD03.A2014062.1930.061.2018051170601.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-03",
+  "product": "MYD03",
+  "name": "MYD03.A2014062.1935.061.2018051170651.hdf",
+  "size": 26135807,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/062/MYD03.A2014062.1935.061.2018051170651.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-03",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014062.1830.002.2021021033336.nc",
+  "size": 70495924,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/062/VNP02MOD.A2014062.1830.002.2021021033336.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-03",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014062.1836.002.2021021033418.nc",
+  "size": 67509066,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/062/VNP02MOD.A2014062.1836.002.2021021033418.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-03",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014062.1830.002.2021020214121.nc",
+  "size": 47662157,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/062/VNP03MOD.A2014062.1830.002.2021020214121.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-03",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014062.1836.002.2021020214852.nc",
+  "size": 41963635,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/062/VNP03MOD.A2014062.1836.002.2021020214852.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-04",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014063.1840.061.2018052075157.hdf",
+  "size": 72868100,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/063/MYD021KM.A2014063.1840.061.2018052075157.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-04",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014063.1845.061.2018052075156.hdf",
+  "size": 69251599,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/063/MYD021KM.A2014063.1845.061.2018052075156.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-04",
+  "product": "MYD03",
+  "name": "MYD03.A2014063.1840.061.2018051172617.hdf",
+  "size": 28351298,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/063/MYD03.A2014063.1840.061.2018051172617.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-04",
+  "product": "MYD03",
+  "name": "MYD03.A2014063.1845.061.2018051172647.hdf",
+  "size": 26880837,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/063/MYD03.A2014063.1845.061.2018051172647.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-05",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014064.1915.061.2018052080800.hdf",
+  "size": 70618937,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/064/MYD021KM.A2014064.1915.061.2018052080800.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-05",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014064.1920.061.2018052080751.hdf",
+  "size": 66716173,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/064/MYD021KM.A2014064.1920.061.2018052080751.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-05",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014064.1925.061.2018052080751.hdf",
+  "size": 69655298,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/064/MYD021KM.A2014064.1925.061.2018052080751.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-05",
+  "product": "MYD03",
+  "name": "MYD03.A2014064.1915.061.2018051174449.hdf",
+  "size": 42205481,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/064/MYD03.A2014064.1915.061.2018051174449.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-05",
+  "product": "MYD03",
+  "name": "MYD03.A2014064.1920.061.2018051174613.hdf",
+  "size": 27752961,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/064/MYD03.A2014064.1920.061.2018051174613.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-05",
+  "product": "MYD03",
+  "name": "MYD03.A2014064.1925.061.2018051174602.hdf",
+  "size": 26410360,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/064/MYD03.A2014064.1925.061.2018051174602.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-05",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014064.1930.002.2021021041330.nc",
+  "size": 65608063,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/064/VNP02MOD.A2014064.1930.002.2021021041330.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-05",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014064.1930.002.2021020234445.nc",
+  "size": 47451724,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/064/VNP03MOD.A2014064.1930.002.2021020234445.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-06",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014065.1830.061.2018052081852.hdf",
+  "size": 67201717,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/065/MYD021KM.A2014065.1830.061.2018052081852.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-06",
+  "product": "MYD03",
+  "name": "MYD03.A2014065.1830.061.2018051175119.hdf",
+  "size": 26830809,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/065/MYD03.A2014065.1830.061.2018051175119.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-06",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014065.1906.002.2021021042833.nc",
+  "size": 67410608,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/065/VNP02MOD.A2014065.1906.002.2021021042833.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-06",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014065.1912.002.2021021043721.nc",
+  "size": 64611382,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/065/VNP02MOD.A2014065.1912.002.2021021043721.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-06",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014065.1918.002.2021021043745.nc",
+  "size": 69518410,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/065/VNP02MOD.A2014065.1918.002.2021021043745.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-06",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014065.1906.002.2021021002143.nc",
+  "size": 59194860,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/065/VNP03MOD.A2014065.1906.002.2021021002143.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-06",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014065.1912.002.2021021002912.nc",
+  "size": 46367584,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/065/VNP03MOD.A2014065.1912.002.2021021002912.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-06",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014065.1918.002.2021021003100.nc",
+  "size": 42364678,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/065/VNP03MOD.A2014065.1918.002.2021021003100.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-10",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014069.1935.061.2018052120630.hdf",
+  "size": 70088529,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/069/MYD021KM.A2014069.1935.061.2018052120630.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-10",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014069.1940.061.2018052120635.hdf",
+  "size": 72854049,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/069/MYD021KM.A2014069.1940.061.2018052120635.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-10",
+  "product": "MYD03",
+  "name": "MYD03.A2014069.1935.061.2018051202453.hdf",
+  "size": 33632770,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/069/MYD03.A2014069.1935.061.2018051202453.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-10",
+  "product": "MYD03",
+  "name": "MYD03.A2014069.1940.061.2018051202357.hdf",
+  "size": 26077597,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/069/MYD03.A2014069.1940.061.2018051202357.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-10",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014069.1936.002.2021021054829.nc",
+  "size": 67656727,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/069/VNP02MOD.A2014069.1936.002.2021021054829.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-10",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014069.1936.002.2021021030019.nc",
+  "size": 47487187,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/069/VNP03MOD.A2014069.1936.002.2021021030019.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-11",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014070.1845.061.2018052142329.hdf",
+  "size": 70541137,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/070/MYD021KM.A2014070.1845.061.2018052142329.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-11",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014070.1850.061.2018052142310.hdf",
+  "size": 73940316,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/070/MYD021KM.A2014070.1850.061.2018052142310.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-11",
+  "product": "MYD03",
+  "name": "MYD03.A2014070.1845.061.2018051204351.hdf",
+  "size": 28593232,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/070/MYD03.A2014070.1845.061.2018051204351.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-11",
+  "product": "MYD03",
+  "name": "MYD03.A2014070.1850.061.2018051204243.hdf",
+  "size": 26853114,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/070/MYD03.A2014070.1850.061.2018051204243.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-11",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014070.1912.002.2021021061311.nc",
+  "size": 67843641,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/070/VNP02MOD.A2014070.1912.002.2021021061311.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-11",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014070.1918.002.2021021061723.nc",
+  "size": 63346265,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/070/VNP02MOD.A2014070.1918.002.2021021061723.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-11",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014070.1924.002.2021021060605.nc",
+  "size": 72226329,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/070/VNP02MOD.A2014070.1924.002.2021021060605.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-11",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014070.1912.002.2021021031843.nc",
+  "size": 59831949,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/070/VNP03MOD.A2014070.1912.002.2021021031843.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-11",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014070.1918.002.2021021032236.nc",
+  "size": 46876482,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/070/VNP03MOD.A2014070.1918.002.2021021032236.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-11",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014070.1924.002.2021021032145.nc",
+  "size": 42476999,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/070/VNP03MOD.A2014070.1924.002.2021021032145.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-12",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014071.1925.061.2018052144855.hdf",
+  "size": 62502482,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/071/MYD021KM.A2014071.1925.061.2018052144855.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-12",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014071.1930.061.2018052144856.hdf",
+  "size": 71526096,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/071/MYD021KM.A2014071.1930.061.2018052144856.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-12",
+  "product": "MYD03",
+  "name": "MYD03.A2014071.1925.061.2018052011047.hdf",
+  "size": 28767417,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/071/MYD03.A2014071.1925.061.2018052011047.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-12",
+  "product": "MYD03",
+  "name": "MYD03.A2014071.1930.061.2018052011128.hdf",
+  "size": 26024233,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/071/MYD03.A2014071.1930.061.2018052011128.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-12",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014071.1854.002.2021021063811.nc",
+  "size": 66341775,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/071/VNP02MOD.A2014071.1854.002.2021021063811.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-12",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014071.1900.002.2021021063545.nc",
+  "size": 64056219,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/071/VNP02MOD.A2014071.1900.002.2021021063545.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-12",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014071.1906.002.2021021063441.nc",
+  "size": 71795506,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/071/VNP02MOD.A2014071.1906.002.2021021063441.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-12",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014071.1854.002.2021021034445.nc",
+  "size": 57372167,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/071/VNP03MOD.A2014071.1854.002.2021021034445.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-12",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014071.1900.002.2021021034631.nc",
+  "size": 46124095,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/071/VNP03MOD.A2014071.1900.002.2021021034631.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-12",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014071.1906.002.2021021034712.nc",
+  "size": 42313471,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/071/VNP03MOD.A2014071.1906.002.2021021034712.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-13",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014072.1835.061.2018052150453.hdf",
+  "size": 76295060,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/072/MYD021KM.A2014072.1835.061.2018052150453.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-13",
+  "product": "MYD03",
+  "name": "MYD03.A2014072.1835.061.2018052013544.hdf",
+  "size": 27263321,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/072/MYD03.A2014072.1835.061.2018052013544.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-13",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014072.1842.002.2021021065245.nc",
+  "size": 68130790,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/072/VNP02MOD.A2014072.1842.002.2021021065245.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-13",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014072.1848.002.2021021064529.nc",
+  "size": 71056507,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/072/VNP02MOD.A2014072.1848.002.2021021064529.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-13",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014072.1842.002.2021021035353.nc",
+  "size": 47062513,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/072/VNP03MOD.A2014072.1842.002.2021021035353.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-13",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014072.1848.002.2021021040048.nc",
+  "size": 42412109,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/072/VNP03MOD.A2014072.1848.002.2021021040048.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-14",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014073.1910.061.2018052085436.hdf",
+  "size": 69747754,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/073/MYD021KM.A2014073.1910.061.2018052085436.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-14",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014073.1915.061.2018052085453.hdf",
+  "size": 67744752,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/073/MYD021KM.A2014073.1915.061.2018052085453.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-14",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014073.1920.061.2018052085501.hdf",
+  "size": 73052272,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/073/MYD021KM.A2014073.1920.061.2018052085501.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-14",
+  "product": "MYD03",
+  "name": "MYD03.A2014073.1910.061.2018051180306.hdf",
+  "size": 38802082,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/073/MYD03.A2014073.1910.061.2018051180306.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-14",
+  "product": "MYD03",
+  "name": "MYD03.A2014073.1915.061.2018051180311.hdf",
+  "size": 27665543,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/073/MYD03.A2014073.1915.061.2018051180311.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-14",
+  "product": "MYD03",
+  "name": "MYD03.A2014073.1920.061.2018051180055.hdf",
+  "size": 26588872,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/073/MYD03.A2014073.1920.061.2018051180055.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-14",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014073.1830.002.2021021070737.nc",
+  "size": 67087068,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/073/VNP02MOD.A2014073.1830.002.2021021070737.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-14",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014073.1830.002.2021021041316.nc",
+  "size": 42169624,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/073/VNP03MOD.A2014073.1830.002.2021021041316.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-15",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014074.1955.061.2018052091541.hdf",
+  "size": 64300226,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/074/MYD021KM.A2014074.1955.061.2018052091541.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-15",
+  "product": "MYD03",
+  "name": "MYD03.A2014074.1955.061.2018051180200.hdf",
+  "size": 29542234,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/074/MYD03.A2014074.1955.061.2018051180200.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-15",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014074.1942.002.2021021072450.nc",
+  "size": 64406111,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/074/VNP02MOD.A2014074.1942.002.2021021072450.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-15",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014074.1942.002.2021021042447.nc",
+  "size": 48048920,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/074/VNP03MOD.A2014074.1942.002.2021021042447.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-16",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014075.1900.061.2018052123251.hdf",
+  "size": 75962161,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/075/MYD021KM.A2014075.1900.061.2018052123251.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-16",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014075.1905.061.2018052123256.hdf",
+  "size": 77750035,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/075/MYD021KM.A2014075.1905.061.2018052123256.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-16",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014075.1910.061.2018052123256.hdf",
+  "size": 72431819,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/075/MYD021KM.A2014075.1910.061.2018052123256.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-16",
+  "product": "MYD03",
+  "name": "MYD03.A2014075.1900.061.2018051194222.hdf",
+  "size": 32115772,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/075/MYD03.A2014075.1900.061.2018051194222.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-16",
+  "product": "MYD03",
+  "name": "MYD03.A2014075.1905.061.2018051194236.hdf",
+  "size": 26771144,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/075/MYD03.A2014075.1905.061.2018051194236.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-16",
+  "product": "MYD03",
+  "name": "MYD03.A2014075.1910.061.2018051194240.hdf",
+  "size": 26939751,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/075/MYD03.A2014075.1910.061.2018051194240.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-16",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014075.1924.002.2021021074632.nc",
+  "size": 66595424,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/075/VNP02MOD.A2014075.1924.002.2021021074632.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-16",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014075.1930.002.2021021073922.nc",
+  "size": 72194534,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/075/VNP02MOD.A2014075.1930.002.2021021073922.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-16",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014075.1924.002.2021021044159.nc",
+  "size": 47381589,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/075/VNP03MOD.A2014075.1924.002.2021021044159.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-16",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014075.1930.002.2021021044126.nc",
+  "size": 42632375,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/075/VNP03MOD.A2014075.1930.002.2021021044126.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-17",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014076.1940.061.2018052125058.hdf",
+  "size": 66961035,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/076/MYD021KM.A2014076.1940.061.2018052125058.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-17",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014076.1945.061.2018052125100.hdf",
+  "size": 75360343,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/076/MYD021KM.A2014076.1945.061.2018052125100.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-17",
+  "product": "MYD03",
+  "name": "MYD03.A2014076.1940.061.2018051200605.hdf",
+  "size": 39234178,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/076/MYD03.A2014076.1940.061.2018051200605.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-17",
+  "product": "MYD03",
+  "name": "MYD03.A2014076.1945.061.2018051200558.hdf",
+  "size": 26394561,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/076/MYD03.A2014076.1945.061.2018051200558.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-17",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014076.1900.002.2021021081133.nc",
+  "size": 69114088,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/076/VNP02MOD.A2014076.1900.002.2021021081133.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-17",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014076.1906.002.2021021081515.nc",
+  "size": 69558016,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/076/VNP02MOD.A2014076.1906.002.2021021081515.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-17",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014076.1912.002.2021021081324.nc",
+  "size": 72744107,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/076/VNP02MOD.A2014076.1912.002.2021021081324.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-17",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014076.1900.002.2021021050716.nc",
+  "size": 58691560,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/076/VNP03MOD.A2014076.1900.002.2021021050716.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-17",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014076.1906.002.2021021050829.nc",
+  "size": 46329904,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/076/VNP03MOD.A2014076.1906.002.2021021050829.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-17",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014076.1912.002.2021021050724.nc",
+  "size": 42490870,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/076/VNP03MOD.A2014076.1912.002.2021021050724.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-18",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014077.1850.061.2018052164301.hdf",
+  "size": 74784713,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/077/MYD021KM.A2014077.1850.061.2018052164301.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-18",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014077.1855.061.2018052164301.hdf",
+  "size": 75707821,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/077/MYD021KM.A2014077.1855.061.2018052164301.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-18",
+  "product": "MYD03",
+  "name": "MYD03.A2014077.1850.061.2018051202753.hdf",
+  "size": 28854113,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/077/MYD03.A2014077.1850.061.2018051202753.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-18",
+  "product": "MYD03",
+  "name": "MYD03.A2014077.1855.061.2018051203059.hdf",
+  "size": 26471185,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/077/MYD03.A2014077.1855.061.2018051203059.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-18",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014077.1848.002.2021021082943.nc",
+  "size": 70893560,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/077/VNP02MOD.A2014077.1848.002.2021021082943.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-18",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014077.1854.002.2021021082857.nc",
+  "size": 73030263,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/077/VNP02MOD.A2014077.1854.002.2021021082857.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-18",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014077.1848.002.2021021053048.nc",
+  "size": 46647773,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/077/VNP03MOD.A2014077.1848.002.2021021053048.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-18",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014077.1854.002.2021021052756.nc",
+  "size": 42589753,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/077/VNP03MOD.A2014077.1854.002.2021021052756.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-19",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014078.1930.061.2018052170747.hdf",
+  "size": 67410647,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/078/MYD021KM.A2014078.1930.061.2018052170747.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-19",
+  "product": "MYD021KM",
+  "name": "MYD021KM.A2014078.1935.061.2018052170754.hdf",
+  "size": 76773999,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD021KM/2014/078/MYD021KM.A2014078.1935.061.2018052170754.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-19",
+  "product": "MYD03",
+  "name": "MYD03.A2014078.1930.061.2018051205553.hdf",
+  "size": 31696134,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/078/MYD03.A2014078.1930.061.2018051205553.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-19",
+  "product": "MYD03",
+  "name": "MYD03.A2014078.1935.061.2018051205836.hdf",
+  "size": 26094115,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MYD03/2014/078/MYD03.A2014078.1935.061.2018051205836.hdf"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-19",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014078.1830.002.2021021085209.nc",
+  "size": 72087443,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/078/VNP02MOD.A2014078.1830.002.2021021085209.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-19",
+  "product": "VNP02MOD",
+  "name": "VNP02MOD.A2014078.1836.002.2021021084014.nc",
+  "size": 70830513,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP02MOD/2014/078/VNP02MOD.A2014078.1836.002.2021021084014.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-19",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014078.1830.002.2021021054310.nc",
+  "size": 47761333,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/078/VNP03MOD.A2014078.1830.002.2021021054310.nc"
+ },
+ {
+  "group": "controls",
+  "day": "2014-03-19",
+  "product": "VNP03MOD",
+  "name": "VNP03MOD.A2014078.1836.002.2021021054238.nc",
+  "size": 42483175,
+  "url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP03MOD/2014/078/VNP03MOD.A2014078.1836.002.2021021054238.nc"
+ }
+]

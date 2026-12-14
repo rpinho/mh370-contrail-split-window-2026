@@ -1,0 +1,23 @@
+{
+ "modis_1905": {
+  "pixels": 90125,
+  "clear_frac": 1.0,
+  "frac_ZD_ge5": 0.0,
+  "frac_ZD_ge4_ZC_ge2": 0.0001,
+  "ZD_p999": 2.61
+ },
+ "modis_1910": {
+  "pixels": 122,
+  "clear_frac": 1.0,
+  "frac_ZD_ge5": 0.0,
+  "frac_ZD_ge4_ZC_ge2": 0.0,
+  "ZD_p999": -0.46
+ },
+ "viirs_1854": {
+  "pixels": 157397,
+  "clear_frac": 0.946,
+  "frac_ZD_ge5": 0.0,
+  "frac_ZD_ge4_ZC_ge2": 0.0,
+  "ZD_p999": 1.31
+ }
+}

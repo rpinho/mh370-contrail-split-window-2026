@@ -1,0 +1,7 @@
+run () {
+	for k in 1 2 3
+	do
+		nice -n 10 ../.venv/bin/python -I code/v2/split.py zmap "$@" 2>&1 | grep -v Warning && break
+	done
+}
+STAGE1 DONE

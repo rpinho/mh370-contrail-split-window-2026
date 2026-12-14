@@ -1,0 +1,18 @@
+viirs 3.0 2.0 40.0 r3=0.43 C3 enrich 0.89 p 1 medS 13.10
+viirs 3.0 2.0 60.0 r3=0.37 C3 enrich 0.61 p 1 medS 4.94
+viirs 3.0 3.0 30.0 r3=0.25 C3 enrich 0.97 p 0.93 medS 9.97
+viirs 3.0 3.0 40.0 r3=0.23 C3 enrich 0.76 p 1 medS 5.08
+viirs 3.0 3.0 60.0 r3=0.20 C3 enrich 0.48 p 1 medS 1.50
+viirs 4.5 0.0 30.0 r3=0.82 C3 enrich 0.94 p 1 medS 13.78
+viirs 4.5 0.0 40.0 r3=0.79 C3 enrich 0.83 p 1 medS 7.79
+viirs 4.5 0.0 60.0 r3=0.74 C3 enrich 0.83 p 1 medS 1.03
+viirs 4.5 1.0 30.0 r3=0.74 C3 enrich 0.90 p 1 medS 12.63
+viirs 4.5 1.0 40.0 r3=0.70 C3 enrich 0.77 p 1 medS 8.00
+viirs 4.5 1.0 60.0 r3=0.65 C3 enrich 0.86 p 1 medS 0.92
+viirs 4.5 2.0 30.0 r3=0.47 C3 enrich 0.86 p 1 medS 10.53
+viirs 4.5 2.0 40.0 r3=0.46 C3 enrich 0.73 p 1 medS 5.88
+viirs 4.5 2.0 60.0 r3=0.40 C3 enrich 0.57 p 1 medS 0.41
+viirs 4.5 3.0 30.0 r3=0.26 C3 enrich 0.77 p 1 medS 4.15
+viirs 4.5 3.0 40.0 r3=0.24 C3 enrich 0.51 p 1 medS 1.59
+viirs 4.5 3.0 60.0 r3=0.20 C3 enrich 0.36 p 1 medS 0.29
+GRID DONE

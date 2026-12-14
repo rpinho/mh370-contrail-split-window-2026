@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "MH370 final turn: a pre-registered split-window contrail search (MODIS and VIIRS, 2014-03-07)"
+type: software
+version: 1.0.0
+date-released: 2026-12-14
+license: CC-BY-4.0
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+keywords:
+  - MH370
+  - contrail
+  - split-window
+  - MODIS
+  - VIIRS
+  - pre-registration
+  - null result
+abstract: >-
+  A pre-registered night thermal-infrared split-window (11-12 um) line search for a contrail from MH370's final
+  major turn on 2014-03-07 (Aqua MODIS and Suomi NPP VIIRS), with planted-line, comparison-night and air-route
+  controls. The pre-registered statistic cannot see a single contrail and 1 K contrails are invisible (2%
+  recall). MODIS: no excess of route-compatible segments (rank 10 of 18); VIIRS underpowered; the air-route
+  control failed in substance. Not peer-reviewed; blind AI referee, two rounds.

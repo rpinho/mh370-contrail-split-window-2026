@@ -1,0 +1,29 @@
+modis 3.0 0.0 30.0 r3=0.93 C3 enrich 1.28 p 1.7e-41 medS 43.08
+modis 3.0 0.0 40.0 r3=0.92 C3 enrich 1.37 p 6.2e-46 medS 21.36
+modis 3.0 0.0 60.0 r3=0.88 C3 enrich 1.35 p 1.2e-20 medS 11.29
+modis 3.0 1.0 30.0 r3=0.73 C3 enrich 1.37 p 3.6e-57 medS 24.92
+modis 3.0 1.0 40.0 r3=0.70 C3 enrich 1.50 p 2.9e-63 medS 11.39
+modis 3.0 1.0 60.0 r3=0.60 C3 enrich 1.75 p 1.2e-62 medS 4.27
+modis 3.0 2.0 30.0 r3=0.35 C3 enrich 1.70 p 7.5e-123 medS 11.14
+modis 3.0 2.0 40.0 r3=0.33 C3 enrich 1.88 p 2.4e-115 medS 5.57
+modis 3.0 2.0 60.0 r3=0.26 C3 enrich 1.88 p 1.5e-54 medS 1.42
+Traceback (most recent call last):
+  File "<lane>/code/v2/stage2.py", line 172, in <module>
+    grid(sys.argv[2])
+    ~~~~^^^^^^^^^^^^^
+  File "<lane>/code/v2/stage2.py", line 166, in grid
+    f.write(json.dumps(r) + '\n')
+            ~~~~~~~~~~^^^
+  File "<python>/lib/python3.14/json/__init__.py", line 235, in dumps
+    return _default_encoder.encode(obj)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "<python>/lib/python3.14/json/encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "<python>/lib/python3.14/json/encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "<python>/lib/python3.14/json/encoder.py", line 182, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type bool is not JSON serializable
+when serializing dict item 'gateC3'
+GRID DONE

@@ -1,0 +1,106 @@
+Only in code/v2: PATHS.diff
+diff -ru -x _ <lane>/code/v2/r1_analyze.py code/v2/r1_analyze.py
+--- <lane>/code/v2/r1_analyze.py	2026-12-14 08:57:12
++++ code/v2/r1_analyze.py	2026-12-14 09:28:37
+@@ -5,7 +5,7 @@
+ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+ import corridors as CO
+ 
+-ROOT = '<lane>'
++ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
+ O, R = ROOT + '/out_v2', ROOT + '/out_v2_r1'
+ TARGET = '2014-03-07'
+ P0 = 0.279 * 30 / 180
+diff -ru -x _ <lane>/code/v2/r1_topscore.py code/v2/r1_topscore.py
+--- <lane>/code/v2/r1_topscore.py	2026-12-14 09:10:00
++++ code/v2/r1_topscore.py	2026-12-14 09:28:37
+@@ -3,8 +3,8 @@
+ single lines (inz runs). Prints, per setting: target top-3 scores, the plant-score quantiles, the fraction of
+ plants (2 K, 3 K; target and comparison) that out-score the target's real top segment, and how many comparison
+ nights have a real top segment above the median 3 K / 2 K plant score."""
+-import json, glob, collections, numpy as np
+-R = '<lane>/out_v2_r1'
++import os, json, glob, collections, numpy as np
++R = os.path.join(os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')), "out_v2_r1")
+ out = {}
+ for st in ('5/0/60', '4/2/40'):
+     top = collections.defaultdict(list)
+diff -ru -x _ <lane>/code/v2/run_r1.sh code/v2/run_r1.sh
+--- <lane>/code/v2/run_r1.sh	2026-12-14 08:55:35
++++ code/v2/run_r1.sh	2026-12-14 09:28:37
+@@ -1,5 +1,5 @@
+ #!/bin/zsh
+ # R1 jobs: 3 at a time, nice, each retried up to 3 times (the Mini SIGTERMs under memory pressure).
+-cd <lane>
+-cat out_v2_r1/jobs_r1.txt | xargs -P 3 -L 1 zsh -c 'for k in 1 2 3; do nice -n 10 ../.venv/bin/python -I code/v2/r1_plant.py "$@" 2>&1 | grep -v Warning; [ ${pipestatus[1]} -eq 0 ] && break; done' _ > out_v2_r1/run_r1.log 2>&1
++cd "$(dirname "$0")/../.."
++cat out_v2_r1/jobs_r1.txt | xargs -P 3 -L 1 zsh -c 'for k in 1 2 3; do nice -n 10 ${PY:-python3} -I code/v2/r1_plant.py "$@" 2>&1 | grep -v Warning; [ ${pipestatus[1]} -eq 0 ] && break; done' _ > out_v2_r1/run_r1.log 2>&1
+ echo R1 DONE >> out_v2_r1/run_r1.log
+diff -ru -x _ <lane>/code/v2/run_r2.sh code/v2/run_r2.sh
+--- <lane>/code/v2/run_r2.sh	2026-12-14 09:21:22
++++ code/v2/run_r2.sh	2026-12-14 09:28:37
+@@ -1,6 +1,6 @@
+ #!/bin/zsh
+ # R2 jobs: 3 at a time, nice, each retried up to 3 times.
+ cd "$(dirname "$0")/../.."
+-PY=${PY:-../.venv/bin/python}
++PY=${PY:-python3}
+ cat out_v2_r2/jobs_r2.txt | xargs -P 3 -L 1 zsh -c 'for k in 1 2 3; do nice -n 10 '$PY' -I code/v2/r2_plant.py "$@" 2>&1 | grep -v Warning; [ ${pipestatus[1]} -eq 0 ] && break; done' _ > out_v2_r2/run_r2.log 2>&1
+ echo R2 DONE >> out_v2_r2/run_r2.log
+diff -ru -x _ <lane>/code/v2/run_stage1.sh code/v2/run_stage1.sh
+--- <lane>/code/v2/run_stage1.sh	2026-12-14 07:01:39
++++ code/v2/run_stage1.sh	2026-12-14 09:28:37
+@@ -1,9 +1,9 @@
+ #!/bin/zsh
+-cd <lane>
++cd "$(dirname "$0")/../.."
+ # modis: 2 in parallel; viirs: serial (about 0.9 GB each). Each job retried up to 3 times.
+-run() { for k in 1 2 3; do nice -n 10 ../.venv/bin/python -I code/v2/split.py zmap "$@" 2>&1 | grep -v Warning && break; done }
++run() { for k in 1 2 3; do nice -n 10 ${PY:-python3} -I code/v2/split.py zmap "$@" 2>&1 | grep -v Warning && break; done }
+ export -f run 2>/dev/null
+-( cat out_v2/jobs_modis.txt | while read a; do echo $a; done | xargs -P 2 -L 1 zsh -c 'for k in 1 2 3; do nice -n 10 ../.venv/bin/python -I code/v2/split.py zmap "$@" 2>&1 | grep -v Warning; [ $? -eq 0 ] && break; done' _ ) > out_v2/stage1_modis.log &
+-( cat out_v2/jobs_viirs.txt | xargs -P 1 -L 1 zsh -c 'for k in 1 2 3; do nice -n 10 ../.venv/bin/python -I code/v2/split.py zmap "$@" 2>&1 | grep -v Warning; [ $? -eq 0 ] && break; done' _ ) > out_v2/stage1_viirs.log &
++( cat out_v2/jobs_modis.txt | while read a; do echo $a; done | xargs -P 2 -L 1 zsh -c 'for k in 1 2 3; do nice -n 10 ${PY:-python3} -I code/v2/split.py zmap "$@" 2>&1 | grep -v Warning; [ $? -eq 0 ] && break; done' _ ) > out_v2/stage1_modis.log &
++( cat out_v2/jobs_viirs.txt | xargs -P 1 -L 1 zsh -c 'for k in 1 2 3; do nice -n 10 ${PY:-python3} -I code/v2/split.py zmap "$@" 2>&1 | grep -v Warning; [ $? -eq 0 ] && break; done' _ ) > out_v2/stage1_viirs.log &
+ wait
+ echo STAGE1 DONE
+diff -ru -x _ <lane>/code/v2/split.py code/v2/split.py
+--- <lane>/code/v2/split.py	2026-12-14 07:13:04
++++ code/v2/split.py	2026-12-14 09:28:37
+@@ -10,7 +10,7 @@
+ import sys, os, glob, json, numpy as np
+ from scipy import ndimage, signal
+ 
+-ROOT = '<lane>'
++ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
+ DL = ROOT + '/dl/laads'
+ OUT = ROOT + '/out_v2'
+ TARGET = '2014-03-07'
+diff -ru -x _ <lane>/code/v2/stage2.py code/v2/stage2.py
+--- <lane>/code/v2/stage2.py	2026-12-14 08:05:37
++++ code/v2/stage2.py	2026-12-14 09:28:37
+@@ -6,7 +6,7 @@
+ from scipy import ndimage
+ from scipy.stats import binomtest
+ from skimage.transform import probabilistic_hough_line
+-sys.path.insert(0, '<lane>/code/v2')
++sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+ import split as SP
+ import corridors as SM   # v1 corridor geometry, unchanged
+ 
+diff -ru -x _ <lane>/code/v2/stage3.py code/v2/stage3.py
+--- <lane>/code/v2/stage3.py	2026-12-14 08:09:29
++++ code/v2/stage3.py	2026-12-14 09:28:37
+@@ -1,10 +1,11 @@
++import os
+ """FREEZE_v2 stage 3: target night vs the 20 comparison nights at the frozen per-sensor setting.
+   stage3.py <sensor> <zd> <zc> <minlen>
+ Reads out_v2/eval_<sensor>_..._target.json (written by stage2.py eval ... --target) and prints
+ S per night, the target rank and the empirical p-value (1 + #comparison S >= target S) / (1 + n).
+ """
+ import sys, json, numpy as np
+-OUT = '<lane>/out_v2'
++OUT = os.path.join(os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')), "out_v2")
+ TARGET = '2014-03-07'
+ sensor, zd, zc, ml = sys.argv[1], float(sys.argv[2]), float(sys.argv[3]), float(sys.argv[4])
+ tag = '%s_zd%g_zc%g_ml%g_target' % (sensor, zd, zc, ml)

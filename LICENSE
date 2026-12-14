@@ -1,0 +1,19 @@
+Text, figures and code in this repository: Creative Commons Attribution 4.0 International (CC BY 4.0).
+Copyright (c) 2026 Ricardo Pinho.
+
+You are free to share and adapt the material for any purpose, even commercially, as long as you give
+appropriate credit, provide a link to the licence, and indicate if changes were made.
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Data credits (data are NOT included in this repository and are not covered by the licence above):
+- Aqua MODIS Level 1B 1 km radiances, MYD021KM collection 6.1, MODIS Characterization Support Team (MCST),
+  NASA LAADS DAAC, doi:10.5067/MODIS/MYD021KM.061.
+- Aqua MODIS geolocation, MYD03 collection 6.1, MCST, NASA LAADS DAAC, doi:10.5067/MODIS/MYD03.061.
+- Suomi NPP VIIRS Level 1B moderate-resolution bands, VNP02MOD collection 2, VIIRS Characterization Support
+  Team (VCST), NASA LAADS DAAC, doi:10.5067/VIIRS/VNP02MOD.002.
+- Suomi NPP VIIRS geolocation, VNP03MOD collection 2, VCST, NASA LAADS DAAC, doi:10.5067/VIIRS/VNP03MOD.002.
+- Version 1 only: NASA Global Imagery Browse Services (GIBS) imagery; MTSAT-2 gridded data from CEReS,
+  Chiba University; two-line element sets from planet4589.org.
+We acknowledge the use of data from NASA's Level-1 and Atmosphere Archive & Distribution System (LAADS) DAAC,
+https://ladsweb.modaps.eosdis.nasa.gov. NASA data are provided without restriction under NASA's Earth science
+data policy; this repository is not endorsed by NASA.
