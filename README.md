@@ -1,6 +1,8 @@
 # MH370 final turn: a split-window contrail search with an author-recorded design freeze, not externally registered (MODIS and VIIRS, 2014-03-07)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25197869.svg)](https://doi.org/10.5281/zenodo.25197869)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25210439.svg)](https://doi.org/10.5281/zenodo.25210439)
+
+Latest version: [10.5281/zenodo.25210439](https://doi.org/10.5281/zenodo.25210439) · all versions: [10.5281/zenodo.25197868](https://doi.org/10.5281/zenodo.25197868)
 
 ## Corrections (v1.1, 2026-12-14)
 
