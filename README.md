@@ -1,4 +1,4 @@
-# MH370 final turn: a pre-registered split-window contrail search (MODIS and VIIRS, 2014-03-07)
+# MH370 final turn: a split-window contrail search with an author-recorded design freeze, not externally registered (MODIS and VIIRS, 2014-03-07)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25197869.svg)](https://doi.org/10.5281/zenodo.25197869)
 
@@ -6,22 +6,26 @@
 
 An independent citation audit found two errors in the prior-art list. I checked the pages and fixed them:
 
-- The figure of 1,372 candidate paths in Godfrey, Iannello and Ulich (2019) was attributed to AirlineRatings (2 July 2019).
+- The figure of 1,372 candidate paths in Godfrey et al. (2019) was attributed to AirlineRatings (2 July 2019).
   AirlineRatings says "hundreds of flight paths". The 1,372 comes from Iannello's post "A Comprehensive Survey of Possible
   MH370 Paths" (30 June 2019), which is now cited for it. RESPONSE_R2.md keeps the old wording as part of the review
   record.
 - The 2020 work by Iannello, Ulich, Godfrey and Banks was cited by its PDF's file name. It now carries the blog post's
   title, "Search Recommendation for MH370's Debris Field" (1 February 2020), with the PDF name in parentheses.
+- After a blind review of these corrections: the study is now credited to "Godfrey et al. (as described in Iannello
+  2019)", since the post credits "Richard Godfrey et al." and gives no full author list. "Pre-registered" in the title,
+  CITATION.cff and README text now reads as an author-recorded design freeze, not externally registered: the freeze
+  times are file times on the analysis machine (see "Design freeze and its limits"). The FREEZE files are unchanged.
 
 No code, data or result changed.
 
 > **Erratum.** The C3 air-route p-values (4e-39, 2e-73) and the phrase "both gates passed" in RESULT_v2.md and
 > FREEZE_v2.1.md are withdrawn; see [ERRATUM_RESULT_v2.md](ERRATUM_RESULT_v2.md). Those two files are kept
-> byte-identical as part of the pre-registration record.
+> byte-identical as part of the design-freeze record.
 
 ## Abstract
 
-The pre-registered statistic S cannot see a single contrail, and contrails with a 1 K drop at 11 µm, the usual
+The frozen statistic S (author-recorded design freeze, not externally registered) cannot see a single contrail, and contrails with a 1 K drop at 11 µm, the usual
 persistent case at night, are invisible to this detector (2% recall).
 
 The search looked for a contrail from MH370's final major turn in night thermal infrared. The turn happened
@@ -31,7 +35,7 @@ The method is a split-window (11-12 µm brightness-temperature difference) line 
 target night was opened and compared against 20 other nights.
 
 Verdict, as in [RESULT_v2_R1.md](RESULT_v2_R1.md):
-- **MODIS (pre-registered):** no excess of route-compatible segments on 2014-03-07 compared with the comparison
+- **MODIS (frozen design):** no excess of route-compatible segments on 2014-03-07 compared with the comparison
   nights. S = 1.65 per 10⁵ km², rank 10 of 18, empirical p = 0.56 (setting 5 / 0 / 60 km). At the original
   frozen setting 4 / 2 / 40 km: S 5.49, rank 9 of 18, p = 0.50. Either way it is an ordinary night.
 - This statistic is not by itself sensitive to a single contrail.
@@ -39,7 +43,7 @@ Verdict, as in [RESULT_v2_R1.md](RESULT_v2_R1.md):
   or against a single contrail**.
 - **VIIRS:** underpowered (no grid setting passed the air-route control). Its S of 4.75 (rank 10 of 18) is
   reported with no claim.
-- **The air-route control (C3) does not demonstrate route enrichment.** The pre-registered gate was met by the
+- **The air-route control (C3) does not demonstrate route enrichment.** The frozen gate was met by the
   letter of FREEZE_v2.1, but in substance the positive control failed.
 
 ## Status
@@ -94,7 +98,7 @@ Verdict, as in [RESULT_v2_R1.md](RESULT_v2_R1.md):
 
 All figures are in out_v2/, out_v2_r1/ and out_v2_r2/ (JSON).
 
-## Pre-registration and its limits
+## Design freeze and its limits
 
 - **Order** (UTC): FREEZE_v2.md on 2026-12-13 at 18:38. The target granules were downloaded on 2026-12-13 at
   18:45, after FREEZE_v2 and before FREEZE_v2.1. The comparison-night grid ran 12:27-13:36 on 12-14.
@@ -142,7 +146,7 @@ All figures are in out_v2/, out_v2_r1/ and out_v2_r2/ (JSON).
     2015.
   - Post hoc, that location is clear sky in MODIS at 19:05 with no line of any bearing, and planted 2-3 K lines
     there were detected 9 of 9 times. This is a different band and time, not a test of his feature.
-- **Godfrey, Iannello and Ulich (2019).** "Blowin' in the Wind", a flight-path study of 1,372 candidate paths, as
+- **Godfrey et al. (as described in Iannello 2019).** "Blowin' in the Wind", a flight-path study of 1,372 candidate paths, as
   described in Iannello, "A Comprehensive Survey of Possible MH370 Paths", 30 June 2019
   (https://mh370.radiantphysics.com/2019/06/30/a-comprehensive-survey-of-possible-mh370-paths/). AirlineRatings
   reported the study on 2 July 2019 as examining "hundreds of flight paths". Also Iannello, "Search Recommendation for MH370's Debris Field", 1 February 2020
@@ -150,7 +154,7 @@ All figures are in out_v2/, out_v2_r1/ and out_v2_r2/ (JSON).
   report by Iannello, Ulich, Godfrey and Banks ("2020-02-01 MH370 Search Area Recommendation"). In what I
   read, neither uses contrail imagery; they are cited as path work.
 - **Kristensen,** "How to find MH370?" (arXiv:1811.09315). Cites "several contrails" as supporting evidence.
-- We found no earlier pre-registered split-window search for this turn in a standard web search. This is not a
+- We found no earlier split-window search with a design frozen in advance for this turn in a standard web search. This is not a
   systematic review.
 
 ## Repository
@@ -158,8 +162,8 @@ All figures are in out_v2/, out_v2_r1/ and out_v2_r2/ (JSON).
 | path | content |
 |---|---|
 | FREEZE.md, RESULT.md, overpasses.md | v1: single-band 11 µm search (uninformative) and the overpass table |
-| FREEZE_v2.md, FREEZE_v2.1.md | the v2 pre-registration and its fallback freeze |
-| RESULT_v2.md, ERRATUM_RESULT_v2.md | the pre-registered result, with its erratum |
+| FREEZE_v2.md, FREEZE_v2.1.md | the v2 design freeze and its fallback freeze |
+| RESULT_v2.md, ERRATUM_RESULT_v2.md | the frozen-design result, with its erratum |
 | RESULT_v2_R1.md, RESPONSE_R1.md, RESPONSE_R2.md | the revisions after referee rounds 1 and 2 |
 | referee/ | both referee reports |
 | code/v2/ | detector (`split.py`, `stage2.py`, `stage3.py`) and post hoc checks (`r1_*`, `r2_*`) |
